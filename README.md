@@ -130,7 +130,11 @@ $ focus --current
 ### `> contribution_snake --run`
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shreya-karna/shreya-karna/output/github-contribution-grid-snake.svg" alt="Animated snake eating my GitHub contribution graph" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shreya-karna/shreya-karna/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shreya-karna/shreya-karna/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/shreya-karna/shreya-karna/output/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
 
 <sub>The snake animation is generated automatically from my GitHub contribution graph.</sub>
