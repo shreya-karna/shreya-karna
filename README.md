@@ -1,18 +1,139 @@
-# 💫 About Me:
-# Hi, I'm Shreya! 👋<br><br>💻 Computer Engineer | Aspiring Software Developer<br><br>I'm passionate about technology, software development, and solving real-world problems through code. I enjoy learning new technologies, building projects, and continuously improving my programming skills.<br><br>### 🚀 About Me<br>- 🎓 Computer Engineering<br>- 💻 Interested in software development and problem-solving<br>- 🌱 Always learning new technologies and exploring new ideas<br>- 🛠️ Building projects to strengthen my technical skills<br>- 🎯 Focused on continuous learning and professional growth<br><br>### 🧰 Tech Interests<br>- Programming & Software Development<br>- Web Development<br>- Data Structures & Algorithms<br>- Git & GitHub<br><br>### 📫 Let's Connect<br>- GitHub: You're already here! 😊<br><br>✨ *Learning, building, and growing one project at a time.*<br>
+```text
+███████╗██╗  ██╗██████╗ ███████╗██╗   ██╗ █████╗
+██╔════╝██║  ██║██╔══██╗██╔════╝╚██╗ ██╔╝██╔══██╗
+███████╗███████║██████╔╝█████╗   ╚████╔╝ ███████║
+╚════██║██╔══██║██╔══██╗██╔══╝    ╚██╔╝  ██╔══██║
+███████║██║  ██║██║  ██║███████╗   ██║   ██║  ██║
+╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝   ╚═╝   ╚═╝  ╚═╝
+```
 
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shree_yah_k) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Shreya Karna) [![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://quora.com/profile/Shreya Karna) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shreyakarna98@gmail.com) 
-
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=shreya-karna&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=shreya-karna&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=shreya-karna&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### `> Shreya Karna — Computer Engineer | QA & Software Development`
 
 ---
-[![](https://komarev.com/ghpvc/?username=shreya-karna&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## `> whoami`
+
+Hey, I'm Shreya — a Computer Engineer interested in building reliable software and making technology work better for people.
+
+I enjoy exploring software development, quality assurance, test automation, APIs, and data-driven applications. I like learning by building practical projects, testing real workflows, and turning problems into working solutions.
+
+```text
+$ focus --current
+  Quality engineering
+  Test automation & API testing
+  Full-stack application development
+  SQL and data validation
+```
+
+---
+
+## `> tech_stack --verbose`
+
+**Languages**
+  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**QA & Testing**
+
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![Pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Manual Testing](https://img.shields.io/badge/Manual_Testing-555555?style=flat-square)
+![API Testing](https://img.shields.io/badge/API_Testing-6B4FBB?style=flat-square)
+
+**Development & Tools**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+---
+
+## `> ls ./projects`
+
+### 🧪 [SauceDemo Selenium Automation](https://github.com/shreya-karna/saucedemo-selenium-automation)
+> Python-based UI automation using Selenium WebDriver, pytest, and the Page Object Model. Covers login, product inventory, and checkout workflows.
+>
+> `Python` `Selenium` `pytest` `POM`
+
+---
+
+### 🔍 [OrangeHRM Manual Testing](https://github.com/shreya-karna/orangehrm-manual-testing)
+> A structured manual QA project covering functional test cases, execution reports, defect logging, risk analysis, and test coverage across core HR modules.
+>
+> `Manual QA` `Test Cases` `Bug Reporting` `Test Documentation`
+
+---
+
+### 🔌 [API Testing with Postman](https://github.com/shreya-karna/api-testing-postman)
+> REST API testing against JSONPlaceholder, including CRUD operations, positive and negative scenarios, response validation, and automated assertions.
+>
+> `Postman` `REST API` `JSON` `Assertions`
+
+---
+
+### 🗄️ [SQL QA Validation](https://github.com/shreya-karna/sql-qa-validation)
+> Database testing project validating employee and department data through SQL queries, joins, aggregations, negative testing, and data-integrity checks.
+>
+> `SQL` `SQLite` `Data Validation`
+
+---
+
+### 📊 [Nepal Economic & Social Data Explorer](https://github.com/shreya-karna/Nepal-Economic-Social-Data-Explorer)
+> A full-stack dashboard for exploring Nepal's economic and social indicators using a React frontend and a Python FastAPI backend.
+>
+> `React` `FastAPI` `Pandas` `Recharts`
+
+---
+
+### 📋 [TaskFlow](https://github.com/shreya-karna/TaskFlow)
+> A full-stack task manager with authentication, a drag-and-drop Kanban board, task priorities, due dates, and a responsive interface.
+>
+> `MongoDB` `Express` `React` `Node.js`
+
+---
+
+### 📄 [ResearchBrief](https://github.com/shreya-karna/ResearchBrief)
+> An AI-assisted report tool that summarizes PDF documents, answers questions grounded in document content, and provides page-level evidence verification.
+>
+> `Python` `PDF Processing` `RAG` `AI`
+
+---
+
+## `> stats --live`
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=shreya-karna&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreya-karna&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=shreya-karna&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+</p>
+
+---
+
+## `> contact --all`
+
+- **GitHub:** [@shreya-karna](https://github.com/shreya-karna)
+- **Email:** [shreyakarna98@gmail.com](mailto:shreyakarna98@gmail.com)
+- **Instagram:** [@shree_yah_k](https://instagram.com/shree_yah_k)
+
+---
+
+```text
+Currently:
+  - Learning and building across QA and software development
+  - Practicing automation, API testing, and SQL validation
+  - Exploring full-stack and data-driven applications
+
+Built with curiosity. Improved with every commit.
+```
