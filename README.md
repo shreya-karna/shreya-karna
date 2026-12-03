@@ -109,6 +109,13 @@ $ focus --current
 
 ---
 
+### 🤖 [Mini RAG Knowledge Assistant](https://github.com/shreya-karna/shreya-karna/tree/main/mini-rag-assistant)
+> A local NLP retrieval assistant that searches a Markdown knowledge base with TF-IDF and cosine similarity, then returns ranked evidence passages with source labels. No API key required.
+>
+> `Python` `scikit-learn` `NLP` `RAG`
+
+---
+
 ### 📄 [ResearchBrief](https://github.com/shreya-karna/ResearchBrief)
 > An AI-assisted report tool that summarizes PDF documents, answers questions grounded in document content, and provides page-level evidence verification.
 >
