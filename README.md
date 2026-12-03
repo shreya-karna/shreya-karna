@@ -118,20 +118,6 @@ $ focus --current
 
 ## `> stats --live`
 
-```text
-╭────────────────────── PLAYER PROFILE ──────────────────────╮
-│  PLAYER: SHREYA KARNA                  CLASS: CODE EXPLORER │
-│  ROLE: COMPUTER ENGINEER               MODE: BUILD + LEARN  │
-├────────────────────────────────────────────────────────────┤
-│  ACTIVE QUESTS                                              │
-│  [✓] QA & TEST AUTOMATION       [✓] FULL-STACK PROJECTS     │
-│  [~] AI / LLM EXPLORATION       [~] DATA & API ENGINEERING  │
-│                                                            │
-│  NEXT BOSS: BUILD AN AI-POWERED PROJECT                     │
-│  REWARD: NEW SKILLS + ONE MORE REPOSITORY                   │
-╰────────────────────────────────────────────────────────────╯
-```
-
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=shreya-karna&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="Live GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreya-karna&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top languages" />
@@ -141,7 +127,17 @@ $ focus --current
   <img src="https://streak-stats.demolab.com?user=shreya-karna&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
-<sub>Stats update from GitHub activity. Quest status is a playful snapshot of what I'm learning and building.</sub>
+### `> contribution_snake --run`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shreya-karna/shreya-karna/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shreya-karna/shreya-karna/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/shreya-karna/shreya-karna/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+<sub>The snake animation is generated automatically from my GitHub contribution graph.</sub>
 
 ---
 
