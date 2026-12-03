@@ -23,6 +23,7 @@ $ focus --current
   Test automation & API testing
   Full-stack application development
   SQL and data validation
+  Exploring AI, LLMs & intelligent applications
 ```
 
 ---
@@ -54,6 +55,13 @@ $ focus --current
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+**AI & Intelligent Systems — currently exploring**
+
+![Artificial Intelligence](https://img.shields.io/badge/AI-Exploring-8A2BE2?style=flat-square&logo= openai&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs-Learning-6E40C9?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-Exploring-0A7EA4?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-Learning-555555?style=flat-square)
 
 ---
 
@@ -110,14 +118,30 @@ $ focus --current
 
 ## `> stats --live`
 
+```text
+╭────────────────────── PLAYER PROFILE ──────────────────────╮
+│  PLAYER: SHREYA KARNA                  CLASS: CODE EXPLORER │
+│  ROLE: COMPUTER ENGINEER               MODE: BUILD + LEARN  │
+├────────────────────────────────────────────────────────────┤
+│  ACTIVE QUESTS                                              │
+│  [✓] QA & TEST AUTOMATION       [✓] FULL-STACK PROJECTS     │
+│  [~] AI / LLM EXPLORATION       [~] DATA & API ENGINEERING  │
+│                                                            │
+│  NEXT BOSS: BUILD AN AI-POWERED PROJECT                     │
+│  REWARD: NEW SKILLS + ONE MORE REPOSITORY                   │
+╰────────────────────────────────────────────────────────────╯
+```
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shreya-karna&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=shreya-karna&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="Live GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreya-karna&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=shreya-karna&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=shreya-karna&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
 </p>
+
+<sub>Stats update from GitHub activity. Quest status is a playful snapshot of what I'm learning and building.</sub>
 
 ---
 
@@ -133,7 +157,8 @@ $ focus --current
 Currently:
   - Learning and building across QA and software development
   - Practicing automation, API testing, and SQL validation
-  - Exploring full-stack and data-driven applications
+  - Exploring full-stack, data-driven, and AI-powered applications
+  - Learning AI fundamentals, LLMs, and retrieval-augmented generation (RAG)
 
 Built with curiosity. Improved with every commit.
 ```
