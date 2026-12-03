@@ -58,7 +58,7 @@ $ focus --current
 
 **AI & Intelligent Systems — currently exploring**
 
-![Artificial Intelligence](https://img.shields.io/badge/AI-Exploring-8A2BE2?style=flat-square&logo= openai&logoColor=white)
+![Artificial Intelligence](https://img.shields.io/badge/AI-Exploring-8A2BE2?style=flat-square)
 ![LLMs](https://img.shields.io/badge/LLMs-Learning-6E40C9?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG-Exploring-0A7EA4?style=flat-square)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-Learning-555555?style=flat-square)
@@ -130,11 +130,7 @@ $ focus --current
 ### `> contribution_snake --run`
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shreya-karna/shreya-karna/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shreya-karna/shreya-karna/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/shreya-karna/shreya-karna/output/github-contribution-grid-snake.svg" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/shreya-karna/shreya-karna/output/github-contribution-grid-snake.svg" alt="Animated snake eating my GitHub contribution graph" width="100%" />
 </p>
 
 <sub>The snake animation is generated automatically from my GitHub contribution graph.</sub>
