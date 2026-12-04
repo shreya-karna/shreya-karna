@@ -139,15 +139,19 @@ $ focus --current
 
 ---
 
-## `> stats --live`
+## `> activity --live`
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=shreya-karna&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="Live GitHub stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=shreya-karna&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=shreya-karna&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub profile statistics" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=shreya-karna&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Most-used programming languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=shreya-karna&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shreya-karna&theme=github-compact&hide_border=true&area=true" alt="Recent GitHub contribution activity graph" />
 </p>
 
 ### `> contribution_snake --run`
@@ -156,11 +160,11 @@ $ focus --current
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shreya-karna/shreya-karna/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shreya-karna/shreya-karna/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/shreya-karna/shreya-karna/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated contribution graph" src="https://raw.githubusercontent.com/shreya-karna/shreya-karna/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
 
-<sub>The snake animation is generated automatically from my GitHub contribution graph.</sub>
+<sub>Contribution stats and the activity graph are loaded dynamically. The snake animation is regenerated daily by GitHub Actions; the first run may take a few minutes to publish its images.</sub>
 
 ---
 
