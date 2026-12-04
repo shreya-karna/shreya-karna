@@ -102,6 +102,20 @@ $ focus --current
 
 ---
 
+### 🏛️ [Complaint Management System](https://github.com/shreya-karna/Complaint-management-system)
+> A full-stack complaint workflow with role-based access, status history, map-based location details, and a separate AI service for assistance. AI recommendations are reviewed by staff.
+>
+> `React` `Express` `MongoDB` `FastAPI` `Python`
+
+---
+
+### 🐞 [QA Defect Management](https://github.com/shreya-karna/qa-defect-management)
+> A QA documentation project covering defect reports, severity and priority, risk analysis, defect metrics, and lifecycle tracking.
+>
+> `Manual QA` `Bug Reporting` `Risk Analysis` `Excel`
+
+---
+
 ### 📋 [TaskFlow](https://github.com/shreya-karna/TaskFlow)
 > A full-stack task manager with authentication, a drag-and-drop Kanban board, task priorities, due dates, and a responsive interface.
 >
@@ -110,7 +124,7 @@ $ focus --current
 ---
 
 ### 🤖 [Mini RAG Knowledge Assistant](https://github.com/shreya-karna/mini-rag-knowledge-assistant)
-> A local NLP retrieval assistant that searches a Markdown knowledge base with TF-IDF and cosine similarity, then returns ranked evidence passages with source labels. No API key required.
+> A document Q&A app with a TF-IDF CLI baseline, semantic retrieval using sentence embeddings, PDF/TXT/Markdown uploads, source passages, and optional local answer generation through Ollama.
 >
 > `Python` `scikit-learn` `NLP` `RAG`
 
