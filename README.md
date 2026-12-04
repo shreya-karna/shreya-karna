@@ -127,6 +127,8 @@ $ focus --current
 > A document Q&A app with a TF-IDF CLI baseline, semantic retrieval using sentence embeddings, PDF/TXT/Markdown uploads, source passages, and optional local answer generation through Ollama.
 >
 > `Python` `scikit-learn` `NLP` `RAG`
+>
+> The `mini-rag-assistant/` folder in this profile repository is an older snapshot; the linked repository is the maintained version.
 
 ---
 
