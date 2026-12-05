@@ -154,6 +154,14 @@ $ focus --current
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=shreya-karna&theme=github-compact&hide_border=true&area=true" alt="Recent GitHub contribution activity graph" />
 </p>
 
+### `> recent_commits --live`
+
+Latest public commits across your repositories. This section refreshes automatically every six hours.
+
+<!-- RECENT-COMMITS:START -->
+_The recent commits list will be populated by GitHub Actions on its next run._
+<!-- RECENT-COMMITS:END -->
+
 ### `> contribution_snake --run`
 
 <p align="center">
