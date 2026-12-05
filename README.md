@@ -159,7 +159,7 @@ $ focus --current
 Latest public commits across your repositories. This section refreshes automatically every six hours.
 
 <!-- RECENT-COMMITS:START -->
-_The recent commits list will be populated by GitHub Actions on its next run._
+_No recent public push commits found yet._
 <!-- RECENT-COMMITS:END -->
 
 ### `> contribution_snake --run`
