@@ -7,7 +7,7 @@
 ╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝   ╚═╝   ╚═╝  ╚═╝
 ```
 
-### `> Shreya Karna — Computer Engineer | QA & Software Development`
+### `> Shreya Karna — Computer Engineer | QA & Software Development | AI`
 
 ---
 
